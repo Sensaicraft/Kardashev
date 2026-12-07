@@ -1,0 +1,13 @@
+{
+  "itemGroup.kardashev": "Example Mod Tab",
+  "block.kardashev.example_block": "Example Block",
+  "item.kardashev.example_item": "Example Item",
+
+  "kardashev.configuration.title": "Kardashev Configs",
+  "kardashev.configuration.section.kardashev.common.toml": "Kardashev Configs",
+  "kardashev.configuration.section.kardashev.common.toml.title": "Kardashev Configs",
+  "kardashev.configuration.items": "Item List",
+  "kardashev.configuration.logDirtBlock": "Log Dirt Block",
+  "kardashev.configuration.magicNumberIntroduction": "Magic Number Text",
+  "kardashev.configuration.magicNumber": "Magic Number"
+}
