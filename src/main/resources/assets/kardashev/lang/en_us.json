@@ -1,13 +1,13 @@
 {
-  "itemGroup.kardashev": "Example Mod Tab",
-  "block.kardashev.example_block": "Example Block",
-  "item.kardashev.example_item": "Example Item",
+  "item.kardashev.raw_tin": "Raw Tin",
+  "item.kardashev.tin_ingot": "Tin Ingot",
+  "item.kardashev.tin_nugget": "Tin Nugget",
 
-  "kardashev.configuration.title": "Kardashev Configs",
-  "kardashev.configuration.section.kardashev.common.toml": "Kardashev Configs",
-  "kardashev.configuration.section.kardashev.common.toml.title": "Kardashev Configs",
-  "kardashev.configuration.items": "Item List",
-  "kardashev.configuration.logDirtBlock": "Log Dirt Block",
-  "kardashev.configuration.magicNumberIntroduction": "Magic Number Text",
-  "kardashev.configuration.magicNumber": "Magic Number"
+  "block.kardashev.tin_block": "Block of Tin",
+  "block.kardashev.raw_tin_block": "Block of Raw Tin",
+  "block.kardashev.tin_ore": "Tin Ore",
+  "block.kardashev.deepslate_tin_ore": "Deepslate Tin Ore",
+
+  "creativetab.kardashev.ores": "Kardashev Ores",
+  "creativetab.kardashev.machines": "Kardashev Machines"
 }

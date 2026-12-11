@@ -1,5 +1,8 @@
 package me.sensaicraft.kardashev;
 
+import me.sensaicraft.kardashev.block.ModBlocks;
+import me.sensaicraft.kardashev.item.ModItems;
+import me.sensaicraft.kardashev.tabs.ModCreativeModeTabs;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -20,10 +23,13 @@ public class Kardashev {
 
     public Kardashev(IEventBus modEventBus, ModContainer modContainer) {
         modEventBus.addListener(this::commonSetup);
+        modContainer.registerConfig(ModConfig.Type.LOCAL, Config.SPEC);
+
+        ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
+        ModCreativeModeTabs.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
-
-        modContainer.registerConfig(ModConfig.Type.LOCAL, Config.SPEC);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {
