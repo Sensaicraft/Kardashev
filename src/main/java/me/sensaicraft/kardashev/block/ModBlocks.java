@@ -6,7 +6,7 @@ import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
@@ -21,25 +21,25 @@ public class ModBlocks {
             new Block(properties
                     .strength(4f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.IRON)
+                    .sound(BlockSoundSets.IRON)
     ));
     public static final DeferredBlock<Block> RAW_TIN_BLOCK = registerBlock("raw_tin_block", properties ->
             new Block(properties
                     .strength(4f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.IRON)
+                    .sound(BlockSoundSets.IRON)
     ));
     public static final DeferredBlock<Block> TIN_ORE = registerBlock("tin_ore", properties ->
             new DropExperienceBlock(UniformInt.of(2, 4), properties
                     .strength(4f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.STONE)
+                    .sound(BlockSoundSets.STONE)
             ));
     public static final DeferredBlock<Block> DEEPSLATE_TIN_ORE = registerBlock("deepslate_tin_ore", properties ->
             new DropExperienceBlock(UniformInt.of(2, 4), properties
                     .strength(4f)
                     .requiresCorrectToolForDrops()
-                    .sound(SoundType.DEEPSLATE)
+                    .sound(BlockSoundSets.DEEPSLATE)
             ));
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Function<BlockBehaviour.Properties, T> function) {

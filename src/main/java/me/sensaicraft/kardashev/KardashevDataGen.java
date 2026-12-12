@@ -1,12 +1,7 @@
 package me.sensaicraft.kardashev;
 
-import me.sensaicraft.kardashev.datagen.ModBlockLootTableProvider;
-import me.sensaicraft.kardashev.datagen.ModBlockTagsProvider;
-import me.sensaicraft.kardashev.datagen.ModModelProvider;
-import me.sensaicraft.kardashev.datagen.ModRecipeProvider;
+import me.sensaicraft.kardashev.datagen.*;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.data.DataGenerator;
-import net.minecraft.data.PackOutput;
 import net.minecraft.data.loot.LootTableProvider;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.storage.loot.parameters.LootContextParamSets;
@@ -23,12 +18,9 @@ public class KardashevDataGen {
 
     @SubscribeEvent
     public static void gatherClientData(GatherDataEvent.Client event) {
-        DataGenerator generator = event.getGenerator();
-        PackOutput output = generator.getPackOutput();
-        var lookupProvider = event.getReloadableLookupProvider();
-
-        generator.addProvider(true, new ModModelProvider(output));
-        generator.addProvider(true, new ModBlockTagsProvider(output, lookupProvider));
+        event.addProvider(ModModelProvider::new);
+        event.addProvider(ModBlockTagsProvider::new);
+        event.addProvider(ModItemTagsProvider::new);
     }
 
     @SubscribeEvent
